@@ -82,10 +82,10 @@ const jsonLd = {
       image: "https://ciraf.jp/og-image.jpg",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "神宮前3-25-18 205 THE SHARE",
+        streetAddress: "広尾5-1-18 M田中ビル302",
         addressLocality: "渋谷区",
         addressRegion: "東京都",
-        postalCode: "150-0001",
+        postalCode: "150-0012",
         addressCountry: "JP",
       },
       telephone: "03-4540-7546",

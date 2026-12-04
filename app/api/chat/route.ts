@@ -7,7 +7,7 @@ const client = new Anthropic({
 
 const COMPANY_INFO = `会社名：シラフ株式会社 / ciraf inc.
 タグライン：私たちは、誰よりも、つくりたい人の味方。
-所在地：東京都渋谷区神宮前3-25-18 205 THE SHARE
+所在地：〒150-0012 東京都渋谷区広尾5-1-18 M田中ビル302
 サービス：企画・設計・制作・運用の4フェーズでデジタルクリエイティブを支援
 実績：CSS Design Awards、Awwwards、FWA等受賞多数
 お問い合わせ：https://ciraf.jp/contact/

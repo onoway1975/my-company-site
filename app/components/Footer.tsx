@@ -65,9 +65,9 @@ export function Footer() {
               ciraf inc.
             </p>
             <address className="not-italic text-xs text-muted leading-loose">
-              〒150-0001 東京都渋谷区神宮前3-25-18
+              〒150-0012 東京都渋谷区広尾5-1-18
               <br />
-              205 THE SHARE
+              M田中ビル302
               <br />
               <span className="inline-block mt-1">
                 TEL&ensp;

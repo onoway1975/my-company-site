@@ -208,12 +208,12 @@ export default function LpPage() {
           <h2 className="text-2xl md:text-3xl font-bold text-ink mb-4">アクセス</h2>
           <p className="text-sm text-muted flex items-center justify-center gap-1.5">
             <MapPin size={13} />
-            〒150-0001 東京都渋谷区神宮前3-25-18 205 THE SHARE
+            〒150-0012 東京都渋谷区広尾5-1-18 M田中ビル302
           </p>
         </div>
         <div className="w-full" style={{ height: 420 }}>
           <iframe
-            src="https://maps.google.com/maps?q=東京都渋谷区神宮前3-25-18&output=embed"
+            src="https://maps.google.com/maps?q=東京都渋谷区広尾5-1-18&output=embed"
             width="100%"
             height="100%"
             style={{ border: 0, display: 'block' }}

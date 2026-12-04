@@ -443,9 +443,9 @@ function LpFooterSection() {
             <p className="text-xs leading-relaxed" style={{ color: '#888' }}>
               シラフ株式会社
               <br />
-              東京都渋谷区神宮前3-25-18
+              東京都渋谷区広尾5-1-18
               <br />
-              THE SHARE 205
+              M田中ビル302
             </p>
           </div>
           {/* Nav links */}
