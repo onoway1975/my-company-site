@@ -357,3 +357,41 @@ p, li, dd {
   }
 }
 
+/* ── Punimoji background bubble animation ── */
+@keyframes poyon {
+  0% {
+    transform: scale(0) rotate(var(--rotation, 0deg));
+    opacity: 0;
+  }
+  15% {
+    transform: scale(1.15) rotate(var(--rotation, 0deg));
+    opacity: 0.5;
+  }
+  25% {
+    transform: scale(1) rotate(var(--rotation, 0deg));
+    opacity: 0.5;
+  }
+  75% {
+    transform: scale(1) rotate(var(--rotation, 0deg));
+    opacity: 0.5;
+  }
+  90% {
+    transform: scale(1.1) rotate(var(--rotation, 0deg));
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0) rotate(var(--rotation, 0deg));
+    opacity: 0;
+  }
+}
+
+.animate-poyon {
+  animation: poyon 4s ease-in-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-poyon {
+    animation: none;
+  }
+}
+

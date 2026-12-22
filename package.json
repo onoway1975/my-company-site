@@ -41,6 +41,7 @@
     "eslint-config-next": "16.1.6",
     "iconv-lite": "^0.6.3",
     "tailwindcss": "^4",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }

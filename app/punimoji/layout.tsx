@@ -106,7 +106,7 @@ export default function PunimojiLayout({
           padding: 20px 24px;
           border-radius: 16px;
           text-align: center;
-          margin: 20px auto;
+          margin: 0 auto;
           max-width: 600px;
           box-shadow:
             0 4px 12px rgba(255, 59, 142, 0.3),
@@ -224,17 +224,7 @@ export default function PunimojiLayout({
         }
 
         .puni-title-img {
-          margin-bottom: -24px;
-        }
-        @media (min-width: 768px) {
-          .puni-title-img {
-            margin-bottom: -60px;
-          }
-        }
-        @media (min-width: 1024px) {
-          .puni-title-img {
-            margin-bottom: -80px;
-          }
+          margin-bottom: 0;
         }
 
         .progress-container {

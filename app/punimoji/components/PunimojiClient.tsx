@@ -2,9 +2,9 @@
 
 import { useEffect, useState, useCallback, useRef } from "react";
 import { type StyleId } from "@/lib/punimoji-prompt";
-import StyleSelector from "./StyleSelector";
 import WordInput from "./WordInput";
 import ResultView from "./ResultView";
+import ComposedPunimojiView from "./ComposedPunimojiView";
 import History, { type HistoryItem } from "./History";
 
 const EXPECTED_DURATION = 60000; // 60秒
@@ -41,6 +41,7 @@ export default function PunimojiClient() {
   const [resultStyle, setResultStyle] = useState<StyleId>("puni");
   const [resultImageUrl, setResultImageUrl] = useState("");
   const [showResult, setShowResult] = useState(false);
+  const [showComposed, setShowComposed] = useState(false);
 
   useEffect(() => {
     setHistory(loadHistory());
@@ -141,16 +142,17 @@ export default function PunimojiClient() {
           display: "flex",
           flexDirection: "column",
           alignItems: "center",
-          padding: "40px 20px 80px",
+          padding: "20px 20px 80px",
+          position: "relative",
         }}
       >
-        <div style={{ position: "relative", zIndex: 1, width: "100%", maxWidth: 720, display: "flex", flexDirection: "column", alignItems: "center" }}>
-          {/* Service pause banner */}
-          <div className="service-pause-banner">
-            <h3>🛑 一時サービス停止のお知らせ</h3>
+        <div style={{ position: "relative", zIndex: 10, width: "100%", maxWidth: 720, display: "flex", flexDirection: "column", alignItems: "center" }}>
+          {/* Service info banner */}
+          <div className="service-pause-banner" style={{ background: "linear-gradient(180deg, #FF7AB5 0%, #FF3B8E 100%)", margin: "0 auto 8px" }}>
+            <h3>🩷 組み合わせモードで復活！</h3>
             <p>
-              運用コストの増加により一時サービスをストップしています。<br />
-              再開までお時間いただければと思います🙏
+              無料・無制限でぷに文字が作れます。<br />
+              ひらがな・カタカナ・英数字・一部記号に対応しています。
             </p>
           </div>
 
@@ -160,9 +162,9 @@ export default function PunimojiClient() {
             alt="ぷっくり文字メーカー｜ぷに文字を作れる無料3D文字ツール"
             className="puni-title-img"
             style={{
-              width: "92%",
-              maxWidth: 720,
-              marginTop: 40,
+              width: "88%",
+              maxWidth: 600,
+              marginTop: 0,
             }}
           />
 
@@ -187,7 +189,7 @@ export default function PunimojiClient() {
               fontSize: 16,
               fontWeight: 500,
               color: "#8B7A9A",
-              marginBottom: 32,
+              marginBottom: 16,
               textAlign: "center",
             }}
           >
@@ -199,30 +201,14 @@ export default function PunimojiClient() {
             <WordInput word={word} onChange={setWord} />
           </div>
 
-          {/* Style selector */}
-          <p
-            style={{
-              fontSize: 13,
-              fontWeight: 700,
-              color: "#8B7A9A",
-              marginBottom: 10,
-              textAlign: "center",
-            }}
-          >
-            スタイル
-          </p>
-          <div style={{ marginBottom: 28, width: "100%" }}>
-            <StyleSelector selected={style} onSelect={setStyle} />
-          </div>
-
-          {/* Generate button — サービス停止中 */}
+          {/* Compose button */}
           <button
             className="btn-puni"
-            disabled={true}
-            onClick={() => {}}
+            disabled={!word.trim()}
+            onClick={() => setShowComposed(true)}
             style={{ width: "100%", maxWidth: 280, marginBottom: 12 }}
           >
-            ⏸️ 現在停止中
+            🩷 ぷに文字作成（無料）
           </button>
 
           {/* How-to link */}
@@ -444,6 +430,14 @@ export default function PunimojiClient() {
           imageUrl={resultImageUrl}
           onClose={() => setShowResult(false)}
           onRegenerate={handleRegenerate}
+        />
+      )}
+
+      {/* Composed view */}
+      {showComposed && word.trim() && (
+        <ComposedPunimojiView
+          word={word.trim()}
+          onClose={() => setShowComposed(false)}
         />
       )}
     </>
