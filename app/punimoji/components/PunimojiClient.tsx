@@ -159,7 +159,7 @@ export default function PunimojiClient() {
           {/* Title image */}
           <img
             src="/punimoji/title.png"
-            alt="ぷっくり文字メーカー｜ぷに文字を作れる無料3D文字ツール"
+            alt="ぷっくり文字メーカー｜無料で作れる3D文字ツール"
             className="puni-title-img"
             style={{
               width: "88%",
@@ -277,28 +277,43 @@ export default function PunimojiClient() {
           {/* History */}
           <History items={history} onSelect={handleHistorySelect} />
 
-          {/* FAQ / About section for SEO */}
+          {/* About / Features / Use cases / FAQ section for SEO */}
           <section style={{ width: "100%", marginTop: 48 }}>
             <div className="card-puni" style={{ textAlign: "left" }}>
+              {/* Section 1: サービス説明 */}
               <h2 style={{ fontSize: 18, fontWeight: 700, color: "#2D1B3D", marginBottom: 20, textAlign: "center" }}>
-                ぷっくり文字メーカーとは？ — 無料で使える3D文字ツール
+                ぷっくり文字メーカーとは？
               </h2>
               <p style={{ fontSize: 14, lineHeight: 1.8, color: "#6B5A7A", marginBottom: 24 }}>
-                ぷっくり文字メーカーは、好きな言葉を入力するだけで、ぷっくりとした3Dバルーン文字（ぷに文字・ぷくぷく文字）をAIで生成できる完全無料の3D文字メーカーです。ひらがな・カタカナ・漢字・英数字対応で、フォント感覚で使える手軽さが特徴。インスタストーリー・うちわ文字・ネームボード・推し活グッズの素材として、背景透過PNGで保存できます。
+                ぷっくり文字メーカーは、好きな言葉を入力するだけで<strong style={{ color: "#2D1B3D" }}>ぷっくりとした3Dバルーン文字（ぷに文字・ぷくぷく文字）</strong>を作れる完全無料の文字メーカーです。ひらがな・カタカナ・英数字・一部記号に対応し、<strong style={{ color: "#2D1B3D" }}>1日の利用回数に上限なし</strong>。生成した画像は背景透過PNGとしてダウンロードでき、インスタストーリー・うちわ文字・ネームボードなど推し活素材にそのまま使えます。会員登録やアプリのインストールは一切不要で、スマホのブラウザからすぐにご利用いただけます。
               </p>
 
+              {/* Section 2: 5つの特徴 */}
               <h3 style={{ fontSize: 15, fontWeight: 700, color: "#2D1B3D", marginBottom: 12 }}>
-                こんな時に使えます
+                5つの特徴
               </h3>
-              <ul style={{ fontSize: 14, lineHeight: 2, color: "#6B5A7A", marginBottom: 24, paddingLeft: 0, listStyle: "none" }}>
-                <li>🎤 推し活のうちわ文字・ネームボード</li>
-                <li>📷 Instagramストーリーの装飾素材</li>
-                <li>💬 LINEのトーク背景や送信用画像</li>
-                <li>🎮 Discordのアイコンや絵文字</li>
-                <li>📝 ブログ記事のアイキャッチ</li>
-                <li>🎁 オリジナルグッズの素材</li>
+              <ul style={{ fontSize: 14, lineHeight: 2.2, color: "#6B5A7A", marginBottom: 24, paddingLeft: 0, listStyle: "none" }}>
+                <li><strong style={{ color: "#2D1B3D" }}>完全無料＆無制限</strong> — 回数制限なし。何度でも作り直しOK</li>
+                <li><strong style={{ color: "#2D1B3D" }}>背景透過PNG</strong> — ストーリーやうちわにそのまま貼れる</li>
+                <li><strong style={{ color: "#2D1B3D" }}>ひらがな〜英数字まで対応</strong> — 推し名・チーム名もカバー</li>
+                <li><strong style={{ color: "#2D1B3D" }}>スマホだけで完結</strong> — アプリ不要、ブラウザで即生成</li>
+                <li><strong style={{ color: "#2D1B3D" }}>高画質3Dデザイン</strong> — ぷっくりバルーン風のかわいい文字</li>
               </ul>
 
+              {/* Section 3: 使い方・活用シーン */}
+              <h3 style={{ fontSize: 15, fontWeight: 700, color: "#2D1B3D", marginBottom: 12 }}>
+                こんなシーンで使えます
+              </h3>
+              <ul style={{ fontSize: 14, lineHeight: 2, color: "#6B5A7A", marginBottom: 24, paddingLeft: 0, listStyle: "none" }}>
+                <li>🎤 推し活のうちわ文字・ネームボード・応援ボード</li>
+                <li>📷 Instagramストーリー・リールの装飾スタンプ</li>
+                <li>💬 LINEのトーク背景・プロフィール画像</li>
+                <li>🎂 誕生日カード・メッセージ画像</li>
+                <li>🎮 Discordアイコン・配信サムネイル</li>
+                <li>🎁 オリジナルグッズ・ステッカー素材</li>
+              </ul>
+
+              {/* Section 4: よくある質問（10問） */}
               <h3 style={{ fontSize: 15, fontWeight: 700, color: "#2D1B3D", marginBottom: 12 }}>
                 よくある質問
               </h3>
@@ -307,59 +322,73 @@ export default function PunimojiClient() {
                   Q. 利用料金はかかりますか？
                 </dt>
                 <dd style={{ marginBottom: 16, marginLeft: 0 }}>
-                  完全無料でご利用いただけます。会員登録も不要です。
-                </dd>
-
-                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
-                  Q. どんな文字が入力できますか？
-                </dt>
-                <dd style={{ marginBottom: 16, marginLeft: 0 }}>
-                  ひらがな・カタカナ・漢字・英数字・絵文字に対応しています。最大10文字まで入力できます。
-                </dd>
-
-                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
-                  Q. 生成した画像はどこで使えますか？
-                </dt>
-                <dd style={{ marginBottom: 16, marginLeft: 0 }}>
-                  Instagramストーリーやリール、LINEアイコン、誕生日カード、推し活デコなど、自由にお使いいただけます。商用利用はご遠慮ください。
+                  完全無料です。会員登録もアプリのインストールも不要で、ブラウザからすぐに使えます。
                 </dd>
 
                 <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
                   Q. 1日に何回使えますか？
                 </dt>
                 <dd style={{ marginBottom: 16, marginLeft: 0 }}>
-                  1日あたりの回数制限があります。制限はリセットされますので、翌日またお楽しみください。
+                  回数制限はありません。何度でも好きなだけ作成できます。
                 </dd>
 
                 <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
-                  Q. スタイルは何種類ありますか？
+                  Q. どんな文字が入力できますか？
                 </dt>
                 <dd style={{ marginBottom: 16, marginLeft: 0 }}>
-                  「ぷに」「ネオン」「メタル」「くれよん」の4種類から選べます。それぞれ雰囲気の異なるぷっくり3D文字が生成されます。
+                  ひらがな・カタカナ・英字（大文字・小文字）・数字・一部の記号（！？♡☆等）に対応しています。
+                </dd>
+
+                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
+                  Q. 漢字は使えますか？
+                </dt>
+                <dd style={{ marginBottom: 16, marginLeft: 0 }}>
+                  現在のバージョンでは漢字には対応しておりません。ひらがな・カタカナ・英数字をご利用ください。
+                </dd>
+
+                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
+                  Q. 最大何文字まで入力できますか？
+                </dt>
+                <dd style={{ marginBottom: 16, marginLeft: 0 }}>
+                  最大10文字まで入力できます。長い言葉は2回に分けて作成し、画像編集アプリで並べるのがおすすめです。
+                </dd>
+
+                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
+                  Q. 生成した画像の背景は透過されますか？
+                </dt>
+                <dd style={{ marginBottom: 16, marginLeft: 0 }}>
+                  はい、背景透過PNGとしてダウンロードできます。写真やストーリーにそのまま重ねて使えます。
                 </dd>
 
                 <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
                   Q. うちわ文字やネームボードに使えますか？
                 </dt>
                 <dd style={{ marginBottom: 16, marginLeft: 0 }}>
-                  はい、推し活のうちわ文字やネームボードの素材として最適です。背景透過PNGで保存できるので、お好みの台紙に組み合わせて使えます。
+                  はい、推し活のうちわ文字やネームボードの素材として最適です。背景透過PNGなので、お好みの台紙に貼り付けてお使いいただけます。
                 </dd>
 
                 <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
-                  Q. ひらがな以外も使えますか？
+                  Q. インスタストーリーで使うにはどうすればいいですか？
                 </dt>
                 <dd style={{ marginBottom: 16, marginLeft: 0 }}>
-                  ひらがな・カタカナ・漢字・英数字すべてに対応しています。日本語の3D文字を作りたい方に最適です。
-                </dd>
-
-                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
-                  Q. インスタストーリーで使う方法は？
-                </dt>
-                <dd style={{ marginBottom: 0, marginLeft: 0 }}>
-                  生成した画像をスマホに保存して、Instagramのストーリー作成画面の「スタンプ」→「写真」から選択するだけ。
+                  画像を保存したら、ストーリー作成画面で「スタンプ」→「写真」から選ぶだけ。
                   <a href="/punimoji/how-to/" style={{ color: "#FF3B8E", fontWeight: 500, marginLeft: 4 }}>
                     詳しい使い方ガイドはこちら
                   </a>
+                </dd>
+
+                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
+                  Q. 商用利用はできますか？
+                </dt>
+                <dd style={{ marginBottom: 16, marginLeft: 0 }}>
+                  個人利用の範囲でお楽しみください。商用利用（販売・広告素材等）はご遠慮いただいております。
+                </dd>
+
+                <dt style={{ fontWeight: 700, color: "#2D1B3D", marginBottom: 4 }}>
+                  Q. スマホでもPCでも使えますか？
+                </dt>
+                <dd style={{ marginBottom: 0, marginLeft: 0 }}>
+                  はい、スマホ・タブレット・PCいずれのブラウザからもご利用いただけます。アプリのインストールは不要です。
                 </dd>
               </dl>
             </div>
