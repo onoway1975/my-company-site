@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { Button } from "../components/Button";
 import { ContactSection } from "../components/ContactSection";
 import { BodyPageType } from "../components/BodyPageType";
 
@@ -136,6 +137,10 @@ export default function ServicePage() {
             <br className="hidden md:block" />
             つくりたい人のビジョンを形にするお手伝いをします。
           </p>
+          <div className="flex flex-wrap gap-3 mt-8">
+            <Button href="/service/web" data-gtm-click="nav_link" data-gtm-location="service_header" data-gtm-label="service_web">Web制作</Button>
+            <Button href="/service/video" data-gtm-click="nav_link" data-gtm-location="service_header" data-gtm-label="service_video">動画制作</Button>
+          </div>
         </div>
       </section>
 

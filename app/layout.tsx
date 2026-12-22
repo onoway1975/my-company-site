@@ -89,7 +89,7 @@ const jsonLd = {
         addressCountry: "JP",
       },
       telephone: "03-4540-7546",
-      sameAs: ["https://note.com/ciraf"],
+      sameAs: ["https://note.com/ciraf_inc"],
     },
   ],
 };

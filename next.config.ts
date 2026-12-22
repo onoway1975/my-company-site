@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
+        hostname: "i.ytimg.com",
+      },
+      {
+        protocol: "https",
         hostname: "assets.st-note.com",
       },
       {

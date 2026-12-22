@@ -10,6 +10,7 @@ export type Work = {
   url?: string;
   credit?: string;
   images?: string[];
+  youtube?: string;
 };
 
 export const works: Work[] = [
@@ -223,6 +224,17 @@ export const works: Work[] = [
       "世界初製薬会社による期間限定の音楽レーベル「SEIROGAN UTILITY RECORDS」のWEBサイト、EVISBEATSとMICHEL☆PUNCH「ポジティブになる音楽」、やけのはら「緊張をほぐす音楽」、Kan Sano「集中する音楽」の制作をさせていただきました。",
     thumbnail: "/images/works/seirogan.webp",
     video: "/videos/works/work-04.mp4",
+  },
+  {
+    slug: "kyuplus",
+    category: ["MOVIE"],
+    title: "灸PLUS イメージムービー",
+    client: "灸PLUS",
+    description:
+      "北海道札幌市円山のお灸・はり治療室「灸PLUS」のイメージムービーを制作しました。",
+    thumbnail: "https://i.ytimg.com/vi/8loyWZ_4hv8/hqdefault.jpg",
+    video: null,
+    youtube: "8loyWZ_4hv8",
   },
 ];
 

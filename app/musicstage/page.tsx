@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import StageClient from "./StageClient";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://ciraf.jp/musicstage/" },
   title: "MUSIC STAGE | ciraf",
   description:
     "音楽に合わせて踊る3Dキャラクターステージ。デモビートを再生するか、iTunesから曲を探して反応を楽しめます。",

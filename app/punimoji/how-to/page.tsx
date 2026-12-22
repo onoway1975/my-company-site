@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "https://ciraf.jp/punimoji/how-to/" },
   title: "ストーリーで使う方法 | ぷに文字メーカー",
   description:
     "ぷに文字をInstagramストーリーに貼る方法を5ステップで解説",

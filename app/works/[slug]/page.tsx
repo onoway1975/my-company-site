@@ -172,7 +172,16 @@ export default async function WorkDetailPage({
 
           {/* Right: Image gallery */}
           <div className="w-full lg:w-1/2 px-8 lg:px-16 py-16 lg:py-24 bg-gray-50 flex flex-col gap-6">
-            {(work.images ?? (work.thumbnail ? [work.thumbnail] : [])).map((src, i) => (
+            {work.youtube ? (
+              <iframe
+                src={`https://www.youtube-nocookie.com/embed/${work.youtube}`}
+                title={work.title}
+                loading="lazy"
+                allow="encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
+                className="w-full aspect-video rounded-[1.25rem]"
+              />
+            ) : (work.images ?? (work.thumbnail ? [work.thumbnail] : [])).map((src, i) => (
               <div key={i} className="relative w-full overflow-hidden rounded-[1.25rem]">
                 <Image
                   src={src}
