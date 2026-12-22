@@ -181,7 +181,7 @@ export default function PunimojiClient() {
               borderWidth: 0,
             }}
           >
-            ぷっくり文字メーカー｜ぷに文字をAIで作る無料3D文字ツール
+            ぷっくり文字メーカー｜ぷくぷく文字・ぷに文字を無料で作る
           </h1>
 
           <p
@@ -193,7 +193,7 @@ export default function PunimojiClient() {
               textAlign: "center",
             }}
           >
-            好きな言葉をぷっくり文字に
+            好きな言葉をぷっくり文字・ぷくぷく文字に
           </p>
 
           {/* Word input */}
@@ -282,7 +282,7 @@ export default function PunimojiClient() {
             <div className="card-puni" style={{ textAlign: "left" }}>
               {/* Section 1: サービス説明 */}
               <h2 style={{ fontSize: 18, fontWeight: 700, color: "#2D1B3D", marginBottom: 20, textAlign: "center" }}>
-                ぷっくり文字メーカーとは？
+                ぷっくり文字メーカー（ぷくぷく文字メーカー）とは？
               </h2>
               <p style={{ fontSize: 14, lineHeight: 1.8, color: "#6B5A7A", marginBottom: 24 }}>
                 ぷっくり文字メーカーは、好きな言葉を入力するだけで<strong style={{ color: "#2D1B3D" }}>ぷっくりとした3Dバルーン文字（ぷに文字・ぷくぷく文字）</strong>を作れる完全無料の文字メーカーです。ひらがな・カタカナ・英数字・一部記号に対応し、<strong style={{ color: "#2D1B3D" }}>1日の利用回数に上限なし</strong>。生成した画像は背景透過PNGとしてダウンロードでき、インスタストーリー・うちわ文字・ネームボードなど推し活素材にそのまま使えます。会員登録やアプリのインストールは一切不要で、スマホのブラウザからすぐにご利用いただけます。
